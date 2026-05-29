@@ -77,7 +77,7 @@ def aplicar_fondo_total(contenido_vista, page: ft.Page):
         bottom=15, right=15
     )
     return ft.Stack([
-        ft.Image(src="xd.png", fit=ft.ImageFit.COVER, expand=True, width=page.window_width, height=page.window_height),
+        ft.Image(src="wall.png", fit=ft.ImageFit.COVER, expand=True, width=page.window_width, height=page.window_height),
         ft.Container(content=contenido_vista, padding=15, expand=True),
         btn_login
     ], expand=True)

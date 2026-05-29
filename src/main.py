@@ -80,8 +80,8 @@ def main(page: ft.Page):
     page.bgcolor = BG_RESPALDO
     page.theme = ft.Theme(font_family="Courier New", visual_density=ft.VisualDensity.COMPACT)
 
-    ruta_fondo = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "xd.png")
-    fondo_imagen = ft.Image(src="assets/xd.png", fit=ft.ImageFit.COVER, expand=True) if os.path.exists(ruta_fondo) else ft.Container(bgcolor=BG_RESPALDO, expand=True)
+    ruta_fondo = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "wall.png")
+    fondo_imagen = ft.Image(src="assets/wall.png", fit=ft.ImageFit.COVER, expand=True) if os.path.exists(ruta_fondo) else ft.Container(bgcolor=BG_RESPALDO, expand=True)
     contenedor_fondo = ft.Container(content=fondo_imagen, left=0, top=0, right=0, bottom=0)
 
     txt_user = ft.TextField(label="[ USUARIO / EMAIL ]", **ESTILO_INPUT)
